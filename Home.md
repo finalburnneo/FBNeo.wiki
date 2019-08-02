@@ -1,7 +1,7 @@
-# Welcome to the FBNeo wiki!
+# Welcome to the FB Neo wiki!
 
 ## Intro
-FB Neo is an arcade emulator supporting the following platforms;
+FB Neo (a.k.a. FinalBurn Neo) is an arcade emulator supporting the following platforms;
 
 * Capcom CPS-1
 * Capcom CPS-2
