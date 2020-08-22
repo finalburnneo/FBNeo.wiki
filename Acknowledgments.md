@@ -6,9 +6,11 @@
 
 <P>There have also been big contributions from iq_132, Captain CPS-X, JacKc, dink and OopsWare.</P>
 
-<P>Individual acknowledgements are also credited in the whatsnew.html file distributed with FB Alpha.</P>
+<P>Individual acknowledgements are also credited in the whatsnew.html file distributed with FB Neo.</P>
 
-<P>The current active Team is Barry, KEV, iq_132, JackC and dink.</P>
+<P>FinalBurn Alpha project is now discontinued. FB Neo is currently the only active FinalBurn fork and was created by many of the former FBA developers.</P>
+
+<P>The original FB Neo active Team is KEV, iq_132, dink, JacKc and bardudreadmon.</P>
 
 <P>Chief Testing Officer and head manager of quality assurance is Gab75.</P>
 
